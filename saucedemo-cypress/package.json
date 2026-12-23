@@ -1,0 +1,13 @@
+{
+  "name": "saucedemo-cypress-e2e",
+  "version": "1.0.0",
+  "description": "Cypress E2E tests for SauceDemo - Part B (Task 1 & Task 2)",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.15.0"
+  }
+}
